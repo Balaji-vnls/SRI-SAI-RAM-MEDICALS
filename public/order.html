@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order - SRI SAI RAM MEDICALS</title>
+    <meta name="description" content="Place your medicine order easily. No registration required.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/order.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>SRI SAI RAM MEDICALS</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/" class="nav-link">Home</a></li>
+                    <li><a href="/catalog" class="nav-link">Medicines</a></li>
+                    <li><a href="/order" class="nav-link active">Order</a></li>
+                    <li><a href="/about" class="nav-link">About</a></li>
+                    <li><a href="/contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Place Your Order</h1>
+                <p>Simple and easy ordering process - no registration required</p>
+            </div>
+
+            <div class="order-container">
+                <!-- Order Items Section -->
+                <div class="order-section">
+                    <h2><i class="fas fa-shopping-cart"></i> Your Order</h2>
+                    <div id="orderItems" class="order-items">
+                        <!-- Order items will be loaded dynamically -->
+                    </div>
+                    <div id="orderTotal" class="order-total">
+                        Total: ₹0.00
+                    </div>
+                    <div class="order-actions">
+                        <a href="/catalog" class="btn btn-secondary">
+                            <i class="fas fa-plus"></i> Add More Medicines
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Order Form Section -->
+                <div class="form-section">
+                    <h2><i class="fas fa-user"></i> Customer Information</h2>
+                    <form id="orderForm" class="order-form">
+                        <div class="form-group">
+                            <label for="customerName">Full Name *</label>
+                            <input type="text" id="customerName" name="customerName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mobileNumber">Mobile Number *</label>
+                            <input type="tel" id="mobileNumber" name="mobileNumber" 
+                                   pattern="[0-9]{10}" maxlength="10" required>
+                            <small>Enter 10-digit mobile number</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prescription">Upload Prescription (Optional)</label>
+                            <input type="file" id="prescription" name="prescription" 
+                                   accept="image/*,.pdf">
+                            <small>Upload prescription image or PDF if required</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Additional Notes (Optional)</label>
+                            <textarea id="notes" name="notes" rows="3" 
+                                      placeholder="Any special instructions or requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <i class="fas fa-paper-plane"></i> Submit Order
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- How It Works Section -->
+            <div class="how-it-works">
+                <h2>How It Works</h2>
+                <div class="steps-grid">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Browse & Add</h3>
+                        <p>Browse our medicine catalog and add items to your order</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Fill Details</h3>
+                        <p>Provide your contact information and upload prescription if needed</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Submit Order</h3>
+                        <p>Submit your order request and we'll contact you for confirmation</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Get Medicines</h3>
+                        <p>Collect your medicines from our store or arrange delivery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SRI SAI RAM MEDICALS</h3>
+                    <p>Your trusted neighborhood pharmacy committed to your health and well-being.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/catalog">Medicines</a></li>
+                        <li><a href="/order">Place Order</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91 831 055 2104</p>
+                    <p><i class="fas fa-envelope"></i> info@srisairammedicals.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> OPP GOVT HOSPITAL, RAILWAY STN ROAD, KAMASAMUDRAM PIN-563129</p>
+                    <p><i class="fas fa-map-pin"></i> GPS: 12°52'40.5"N 78°11'58.3"E</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SRI SAI RAM MEDICALS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

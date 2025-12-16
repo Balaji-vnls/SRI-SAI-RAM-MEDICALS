@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Catalog - SRI SAI RAM MEDICALS</title>
+    <meta name="description" content="Browse our complete medicine catalog with tablets, syrups, injections, and healthcare products.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/catalog.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>SRI SAI RAM MEDICALS</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/" class="nav-link">Home</a></li>
+                    <li><a href="/catalog" class="nav-link active">Medicines</a></li>
+                    <li><a href="/order" class="nav-link">Order</a></li>
+                    <li><a href="/about" class="nav-link">About</a></li>
+                    <li><a href="/contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Medicine Catalog</h1>
+                <p>Browse our complete collection of medicines and healthcare products</p>
+            </div>
+
+            <!-- Filters Section -->
+            <div class="filters-section">
+                <div class="search-filter">
+                    <input type="text" id="searchInput" placeholder="Search medicines by name or brand...">
+                    <i class="fas fa-search"></i>
+                </div>
+                
+                <div class="filter-controls">
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                    </select>
+                    
+                    <select id="sortFilter">
+                        <option value="">Sort by</option>
+                        <option value="name">Name (A-Z)</option>
+                        <option value="price-low">Price (Low to High)</option>
+                        <option value="price-high">Price (High to Low)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Medicines Grid -->
+            <div class="medicines-grid" id="medicinesGrid">
+                <!-- Medicines will be loaded dynamically -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SRI SAI RAM MEDICALS</h3>
+                    <p>Your trusted neighborhood pharmacy committed to your health and well-being.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/catalog">Medicines</a></li>
+                        <li><a href="/order">Place Order</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91 831 055 2104</p>
+                    <p><i class="fas fa-envelope"></i> info@srisairammedicals.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> OPP GOVT HOSPITAL, RAILWAY STN ROAD, KAMASAMUDRAM PIN-563129</p>
+                    <p><i class="fas fa-map-pin"></i> GPS: 12.877926, 78.199529</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SRI SAI RAM MEDICALS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
